@@ -1,1 +1,1 @@
-# Coming Soon
+https://en.scratch-wiki.info/wiki/User:Kenny2scratch/Project_Guides/python-mahjong
